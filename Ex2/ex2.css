@@ -1,0 +1,29 @@
+body {
+        margin: 0;
+        padding: 0;
+      }
+
+      .main {
+        height: 100vh;
+        background: #25384b;
+        padding-left: 3em;
+        padding-right: 3em;
+        display: flex;
+      }
+
+      .left-section {
+        background: #a3cfcc;
+        flex-grow: 1;
+        margin-right: 3em;
+      }
+
+      .right-section {
+        background: #f7cfb6;
+        width: 10em;
+      }
+
+      .item {
+        background: #86c2de;
+        height: 100px;
+        margin: 1em;
+      }

@@ -1,0 +1,26 @@
+body{
+        margin: 0;
+        padding: 0;
+        background: pink;
+      }
+  
+      .container {
+        height: 100vh;
+        background: greenyellow;
+        margin-left: 10em;
+        margin-right: 10em;
+        display: flex;
+        flex-direction: column;
+        gap: 1em;
+      }
+
+      header,
+      footer {
+        background: grey;
+        height: 100px;
+      }
+
+      main {
+        background: grey;
+        flex-grow: 1;
+      }
